@@ -1,0 +1,20 @@
+hideBrowser: true
+
+name: project_andromeda
+displayName: Project_Andromeda
+author: Zothra
+description: A mod that add tons of content including 5 new planets.
+version: 0.1
+minGameVersion: 160
+
+main: "project.ProjectAndromeda"
+java: true
+
+contentOrder: [
+    Quari
+    Aquaris
+    Radium
+    Auctoritas
+    Mortuus
+    Vita
+]

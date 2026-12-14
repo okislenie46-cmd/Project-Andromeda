@@ -1,0 +1,112 @@
+name: Mortuus
+description: spread spread spread spread
+parent: Quari
+solarSystem: Quari
+alwaysUnlocked: true
+accessible: true
+visible: true
+radius: 3
+sectorSize: 2
+sectorSeed: 191618512
+mesh: [
+ {
+    type: NoiseMesh
+    divisions: 4
+    seed: 191618512
+    radius: 2.85
+    color1: 4e0d0d
+    color2: 6e151d
+    octaves: 4
+    persistence: 2.2
+    mag: 1.2
+    colorOct: 3
+    colorScale:	0.65
+    colorThreshold:	0.45
+  }
+  {
+    type: NoiseMesh
+    divisions: 6
+    radius: 2.782
+    seed: 191618513
+    color1: 9d404b
+    color2: 7a333a
+    octaves: 5
+    persistence: 1.5
+    mag: 1
+    colorOct:	5
+    colorScale:	2.65
+    colorThreshold:	0.45
+  }
+  {
+    type: NoiseMesh
+    divisions: 6
+    seed: -191618514
+    radius: 2.79955313245
+    color1: "7d0000"
+    color2: 5e0f0f
+    octaves: 4
+    persistence: 1.3
+    mag: 0.6
+    colorOct: 5
+    colorScale:	2
+    colorThreshold:	0.2
+  }
+  {
+    type: NoiseMesh
+    seed: 191618511
+    divisions: 6
+    color1: 4f061d
+    color2: 6a0609
+    radius: 2.84191618514
+    octaves: 6
+    persistence: 0.4
+    scale: 1.5
+    mag: 1.6
+    colorOct: 5
+    colorScale:	2
+    colorThreshold:	0.2
+  }
+  {
+    type: NoiseMesh
+    divisions: 6
+    seed: 191618510
+    radius: 2.773
+    color1: 8f0e00
+    color2: a71100
+    octaves: 6
+    persistence: 0.9
+    colorOct: 5
+    colorScale:	4
+    colorThreshold:	0.2
+  }
+]
+
+hasAtmosphere: true
+atmosphereColor: 8f0e00
+atmosphereRadIn: 0
+atmosphereRadOut: 3.5
+icon: planet
+iconColor: 8f0e00
+bloom: false
+minZoom: 1
+orbitRadius: 65
+orbitSpacing: 5
+orbitTime: 6750
+drawOrbit: true
+tidalLock: true
+allowCampaignRules: true
+allowLaunchLoadout: false
+allowLaunchSchematics: false
+allowLaunchToNumbered: false
+allowLegacyLaunchPads: false
+allowSectorInvasion: true
+allowSelfSectorLaunch: false
+allowWaves: true
+
+showRtsAIRule: true
+prebuildBase: false
+clearSectorOnLose: true
+enemyCoreSpawnReplace: false
+updateLighting: false
+
+launchCandidates: []

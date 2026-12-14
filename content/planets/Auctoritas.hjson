@@ -1,0 +1,94 @@
+name: Auctoritas
+description: Watch it all burn...
+parent: Quari
+solarSystem: Quari
+alwaysUnlocked: true
+accessible: true
+visible: true
+radius: 1.9
+sectorSize: 2
+sectorSeed: 2402439
+mesh: [
+ {
+    type: NoiseMesh
+    divisions: 4
+    seed: -1
+    radius: 1.67
+    color1: 480505
+    color2: 690c0c
+    octaves: 4
+    persistence: 2.2
+    mag: 1.2
+  }
+  {
+    type: NoiseMesh
+    divisions: 5
+    radius: 1.682
+    seed: -4
+    color1: 452222
+    color2: 460000
+    octaves: 5
+    persistence: 1.5
+    mag: 1
+  }
+  {
+    type: NoiseMesh
+    divisions: 4
+    seed: -3
+    radius: 1.68553132
+    color1: ff8000
+    color2: ff2a00
+    octaves: 4
+    persistence: 1.3
+    mag: 0.6
+  }
+  {
+    type: NoiseMesh
+    seed: 149
+    divisions: 6
+    color1: 870e0e
+    color2: ff00006f
+    radius: 1.64
+    octaves: 5
+    persistence: 1.7
+    scale: 0.35
+    mag: 1.6
+  }
+  {
+    type: NoiseMesh
+    divisions: 4
+    seed: 1993
+    radius: 1.673
+    color1: 4600a2
+    color2: 3f006aff
+    octaves: 5.7
+    persistence: 0.9
+  }
+]
+
+hasAtmosphere: false
+icon: planet
+iconColor: d20000ff
+bloom: false
+minZoom: 1
+orbitRadius: 35
+orbitSpacing: 5
+orbitTime: 6750
+drawOrbit: true
+tidalLock: true
+allowCampaignRules: true
+allowLaunchLoadout: false
+allowLaunchSchematics: false
+allowLaunchToNumbered: false
+allowLegacyLaunchPads: false
+allowSectorInvasion: true
+allowSelfSectorLaunch: false
+allowWaves: true
+
+showRtsAIRule: true
+prebuildBase: false
+clearSectorOnLose: true
+enemyCoreSpawnReplace: false
+updateLighting: false
+
+launchCandidates: []

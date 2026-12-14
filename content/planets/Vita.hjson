@@ -1,0 +1,84 @@
+name: Vita
+description: Life?
+parent: Quari
+solarSystem: Quari
+alwaysUnlocked: true
+accessible: true
+visible: true
+radius: 2.2
+sectorSize: 2
+sectorSeed: 191618512
+mesh: [
+ {
+    type: NoiseMesh
+    divisions: 4
+    seed: 722342
+    radius: 2.031
+    color1: 3157af
+    color2: 1c3dab
+    octaves: 3
+    persistence: 1.1
+  }
+  {
+    type: NoiseMesh
+    divisions: 5
+    radius: 2.1
+    seed: 932674
+    color1: 3f9d63
+    color2: 36b390
+    octaves: 3
+    persistence: 0.63
+  }
+  {
+    type: NoiseMesh
+    divisions: 4
+    seed: 1129324
+    radius: 2
+    color1: 8a8d81
+    color2: b8b7a1
+    octaves: 5
+    persistence: 0.63
+  }
+  {
+    type: NoiseMesh
+    seed: 772492
+    divisions: 3
+    color1: 4f4f4f
+    color2: 6b6762
+    radius: 2
+    octaves: 5
+    persistence: 1.3
+    scale: 0.77
+    mag: 1
+  }
+]
+
+hasAtmosphere: true
+atmosphereColor: b5ffaf
+atmosphereRadIn: 0
+atmosphereRadOut: 2.5
+icon: planet
+iconColor: 00c013
+bloom: false
+minZoom: 1
+orbitRadius: 48
+orbitSpacing: 5
+orbitTime: 6550
+drawOrbit: true
+tidalLock: true
+allowCampaignRules: true
+allowLaunchLoadout: false
+allowLaunchSchematics: false
+allowLaunchToNumbered: false
+allowLegacyLaunchPads: false
+allowSectorInvasion: true
+allowSelfSectorLaunch: false
+allowWaves: true
+
+showRtsAIRule: true
+prebuildBase: false
+clearSectorOnLose: true
+enemyCoreSpawnReplace: false
+updateLighting: false
+
+launchCandidates: []
